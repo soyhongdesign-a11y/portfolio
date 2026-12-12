@@ -86,6 +86,7 @@ img,video{display:block;max-width:100%;height:auto}
 .wide{max-width:720px;margin:0 auto}
 mark{background:linear-gradient(transparent 55%,var(--mark) 55%);color:inherit;padding:0 .1em}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:860px){.crumb{left:0!important;right:0!important;top:0!important;border-radius:0!important;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 12px!important;background:var(--bg)!important;box-shadow:0 1px 0 var(--line)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
 @media(max-width:640px){h1{font-size:32px}h2{font-size:26px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.fpan .panel{border-radius:16px;padding:48px 16px 0}.fpan{grid-template-columns:1fr}}
 
 @media(min-width:1180px){&.noside{padding-left:max(16px,env(safe-area-inset-left,0px))}}
@@ -294,6 +295,7 @@ h1{font:400 58px/1.1 var(--serif);letter-spacing:-.022em;margin:0 0 52px}
 .ai{--tint:#FCE9E8}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) & .ai{--tint:#3A2524}}
 :root[data-theme="dark"] & .ai{--tint:#3A2524}
+@media(max-width:860px){.ai{padding-top:56px}}
 @media(max-width:720px){
   .ai h1{font-size:32px}
   .ai .res{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -311,7 +313,7 @@ h1{font:400 58px/1.1 var(--serif);letter-spacing:-.022em;margin:0 0 52px}
 <a href="#about">About</a>
 </nav>
 <main class="ai">
-<h1 data-k="i19">I don’t just ask AI questions.        <em>I build it into the work.</em></h1>
+<h1 data-k="i19">I don’t just ask AI questions.<br/><em>I build it into the work.</em></h1>
 <p class="dek" data-k="i20">Repeatable AI workflows for a national campaign and a global partner summit, with me reviewing every output.</p>
 <div class="res">
 <div><s data-k="i21">48 hours</s><b data-k="i22">30 min</b><span data-k="i23">Government report</span></div>
@@ -447,10 +449,10 @@ h1{font:400 58px/1.1 var(--serif);letter-spacing:-.022em;margin:0 0 52px}
 .ow-ph:hover figcaption,.ow-ph:focus-visible figcaption,.ow-ph.on figcaption{opacity:1;transform:translate(-50%,0)}
 :root.editing & .ow-ph figcaption{opacity:1;pointer-events:auto}
 
-@media(max-width:860px){.board{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:40px 16px;padding:56px 16px 24px;justify-items:center}.it{position:static}.olink{grid-column:1 / -1;order:4;justify-self:center}.pol,.note{width:100%;max-width:220px}.ow-set{position:relative;left:auto!important;top:auto!important;width:100%;height:190px;grid-column:1 / -1;order:3}.ow-fan{left:50%;top:24px}.brw-pill.nv{display:none}.ow-ph{width:92px;left:-46px}.ow-ph:nth-child(1){--x:-96px}.ow-ph:nth-child(2){--x:-32px}.ow-ph:nth-child(3){--x:32px}.ow-ph:nth-child(4){--x:96px}}
+@media(max-width:860px){.board{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:24px 16px;padding:28px 16px 32px;justify-items:center}.it{position:static}.olink{grid-column:1 / -1;order:4;justify-self:center}.pol,.note{width:100%;max-width:220px}.ow-set{position:relative;left:auto!important;top:auto!important;width:100%;height:170px;grid-column:1 / -1;order:3}.ow-fan{left:50%;top:18px}.pol,.note{align-self:start;transform:none!important}.olink{transform:none!important}.brw-pill.nv{display:none}.ow-ph{width:92px;left:-46px}.ow-ph:nth-child(1){--x:-96px}.ow-ph:nth-child(2){--x:-32px}.ow-ph:nth-child(3){--x:32px}.ow-ph:nth-child(4){--x:96px}}
 @media(max-width:1000px){.bento{grid-template-columns:1fr 1fr}.b.w2{grid-column:span 2}}
 @media(max-width:860px){.about{padding-top:56px}}
-@media(max-width:640px){.bento{grid-template-columns:1fr}.b.w2{grid-column:auto}.career li{grid-template-columns:1fr}.career .y{grid-row:auto;grid-column:auto;text-align:left}}
+@media(max-width:640px){.b{justify-content:flex-start;gap:24px}.ow-ph{width:84px;left:-42px}.ow-ph:nth-child(1){--x:-88px}.ow-ph:nth-child(2){--x:-30px}.ow-ph:nth-child(3){--x:30px}.ow-ph:nth-child(4){--x:88px}.bento{grid-template-columns:1fr}.b.w2{grid-column:auto}.career li{grid-template-columns:1fr}.career .y{grid-row:auto;grid-column:auto;text-align:left}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) & .mono{filter:invert(1)}}
 :root[data-theme="dark"] & .mono{filter:invert(1)}
 }@keyframes caret{50%{opacity:0}}</style>
@@ -810,7 +812,7 @@ document.querySelector('.dnext').onclick=function(){t.scrollBy({left:t.clientWid
 .pc .t{display:block;margin:14px 6px 0;font-size:16px;line-height:1.35;font-weight:500;color:#232B36}
 .pc small{display:block;margin:6px 6px 0;font-size:14px;color:#8A8F96}
 .pc:focus-visible{outline:3px solid var(--green);outline-offset:4px}
-@media(max-width:900px){.press{justify-content:flex-start;overflow-x:auto;padding:36px 16px 24px;margin:0 -16px;scroll-snap-type:x mandatory}.pc{flex-basis:230px;scroll-snap-align:center}.pc+.pc{margin-left:-48px}}
+@media(max-width:900px){.press{justify-content:flex-start;overflow-x:auto;padding:36px 16px 24px;margin:0 -16px;scroll-snap-type:x mandatory}.pc{flex-basis:230px;scroll-snap-align:center}.pc+.pc{margin-left:12px}.pc{transform:none!important}}
 .take{display:grid;gap:12px;margin-top:40px}
 .take div{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line)}
 .take div:last-child{border-bottom:1px solid var(--line)}
@@ -851,7 +853,8 @@ document.querySelector('.dnext').onclick=function(){t.scrollBy({left:t.clientWid
 </section>
 </main>
 <style data-own="">.v-cs{
-.next{margin-top:96px;padding-top:40px;border-top:1px solid var(--line)}
+.next{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
+.take>div:last-child{border-bottom:0}
 .next small{display:block;font-size:14px;color:var(--muted);margin-bottom:6px}
 .next a{text-decoration:none;font:400 22px/1.35 var(--serif)}
 .next a:hover{color:var(--green-ink)}
@@ -861,7 +864,7 @@ document.querySelector('.dnext').onclick=function(){t.scrollBy({left:t.clientWid
 .fn.links a:hover{color:var(--green-ink)}
 }</style>
 <footer class="wide next">
-<div><small data-k="c323">Next project</small><a data-k="c324" href="#home">Paying people back for bringing their own container →</a></div>
+<div><small data-k="c323">Back to</small><a data-k="c324" href="#home">All work →</a></div>
 <span class="fn links"><a data-k="c325" href="mailto:soyhong.design@gmail.com">soyhong.design@gmail.com</a><a data-k="c326" href="https://www.linkedin.com/in/soyhong/">LinkedIn</a><a data-k="c327" href="Soy_Hong_Resume.pdf">Resume</a><span class="built" data-k="c328">Built with <a href="https://www.anthropic.com/claude-code" rel="noopener" target="_blank">Claude Code</a> · 2026</span></span>
 </footer>
 </div>
@@ -1076,7 +1079,7 @@ document.querySelector('.dnext').onclick=function(){t.scrollBy({left:t.clientWid
 </div>
 </section>
 </main>
-<footer class="wide next"><div><small data-k="x416">Next project</small><a data-k="x417" href="#webos">webOS Summit →</a></div><span class="fn links"><a data-k="x418" href="mailto:soyhong.design@gmail.com">soyhong.design@gmail.com</a><a data-k="x419" href="https://www.linkedin.com/in/soyhong/">LinkedIn</a><a data-k="x420" href="Soy_Hong_Resume.pdf">Resume</a><span class="built" data-k="x421">Built with <a href="https://www.anthropic.com/claude-code" rel="noopener" target="_blank">Claude Code</a> · 2026</span></span></footer>
+<footer class="wide next"><div><small data-k="x416">Back to</small><a data-k="x417" href="#home">All work →</a></div><span class="fn links"><a data-k="x418" href="mailto:soyhong.design@gmail.com">soyhong.design@gmail.com</a><a data-k="x419" href="https://www.linkedin.com/in/soyhong/">LinkedIn</a><a data-k="x420" href="Soy_Hong_Resume.pdf">Resume</a><span class="built" data-k="x421">Built with <a href="https://www.anthropic.com/claude-code" rel="noopener" target="_blank">Claude Code</a> · 2026</span></span></footer>
 </div>
 <div class="v-cs" data-view="webos" hidden="" style="--green:#E8503F;--green-ink:#B8392B;--mint:#FDE8E5;--mark:#F9C9C2">
 <nav aria-label="On this page" class="side"><ol>
@@ -1247,6 +1250,11 @@ document.querySelector('.dnext').onclick=function(){t.scrollBy({left:t.clientWid
 })();
 </script>
 <script data-own="">
+(function(){
+  function sync(){ document.querySelectorAll('[data-view] video[autoplay]').forEach(function(v){ var on=!v.closest('[data-view]').hidden; if(on){ v.muted=true; v.setAttribute('playsinline',''); var p=v.play(); if(p&&p.catch) p.catch(function(){}); } else v.pause(); }); }
+  addEventListener('hashchange',function(){ setTimeout(sync,60); }); addEventListener('load',sync); document.addEventListener('visibilitychange',function(){ if(!document.hidden) sync(); }); setTimeout(sync,300);
+  document.addEventListener('touchstart',function once(){ sync(); document.removeEventListener('touchstart',once); },{passive:true});
+})();
 document.querySelectorAll('.pc').forEach(function(c){c.addEventListener('click',function(e){
   if(document.documentElement.classList.contains('editing')||c.getAttribute('href')==='#') e.preventDefault();
 });});
